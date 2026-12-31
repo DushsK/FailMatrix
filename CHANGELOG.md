@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- Reject test result imports whose saved job configuration cannot verify the step, and preserve incomplete reports across reimports (#132).
+
 ## 0.1.2 (2026-12-29)
 
 ### Fixed
